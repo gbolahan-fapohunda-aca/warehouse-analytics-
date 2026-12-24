@@ -1,0 +1,135 @@
+table,column,dtype,role,description,rows,nulls,unique,example
+branches,branch_id,str,Identifier / join key,Branch id,6,0,6,DEL001
+branches,branch_name,str,Category / text,Branch name,6,0,6,Delhi Central
+branches,city,str,Category / text,City,6,0,6,Delhi
+branches,state,str,Category / text,State,6,0,6,Delhi
+branches,region,str,Category / text,Region,6,0,4,North
+branches,warehouse_type,str,Category / text,Warehouse type,6,0,4,Central
+branches,warehouse_capacity,str,Category / text,Warehouse capacity,6,0,6,45230 sqft
+branches,service_center_available,str,Category / text,Service center available,6,0,2,Yes
+branches,manager_id,int64,Identifier / join key,Manager id,6,0,6,9593
+branches,total_employees,int64,Numeric measure,Total employees,6,0,6,92
+branches,avg_monthly_revenue,int64,Numeric measure,Avg monthly revenue,6,0,6,5234890
+branches,monthly_operational_cost,int64,Numeric measure,Monthly operational cost,6,0,6,3189000
+branches,market_demand_index,int64,Numeric measure,Market demand index,6,0,4,9
+customers,customer_id,str,Identifier / join key,Customer id,500,0,500,C0001
+customers,customer_type,str,Category / text,Customer type,500,0,5,Retail
+customers,industry_segment,str,Category / text,Industry segment,500,0,6,Construction
+customers,city,str,Category / text,City,500,0,21,Kolkata
+customers,state,str,Category / text,State,500,0,16,West Bengal
+customers,pincode,int64,Numeric measure,Pincode,500,0,500,991035
+customers,region,str,Category / text,Region,500,0,6,East
+customers,branch_id,str,Identifier / join key,Branch id,500,0,6,KOL001
+customers,credit_limit,int64,Numeric measure,Credit limit,500,0,500,45896
+customers,current_balance,int64,Numeric measure,Current balance,500,0,499,43284
+customers,payment_terms,str,Category / text,Payment terms,500,0,5,Advance
+customers,customer_since,datetime64[us],Date,Customer since,500,0,467,2024-04-10 00:00:00
+customers,last_purchase_date,datetime64[us],Date,Last purchase date,500,0,449,2024-04-25 00:00:00
+customers,total_purchase_value,int64,Numeric measure,Total purchase value,500,0,500,3892818
+customers,customer_rating,int64,Numeric measure,Customer rating,500,0,5,4
+inventory_master,product_id,str,Identifier / join key,Product id,180,0,30,P001
+inventory_master,branch_id,str,Identifier / join key,Branch id,180,0,6,DEL001
+inventory_master,opening_stock,int64,Numeric measure,Opening stock,180,0,127,196
+inventory_master,reorder_level,int64,Numeric measure,Reorder level,180,0,75,59
+inventory_master,safety_stock,int64,Numeric measure,Safety stock,180,0,63,46
+inventory_master,max_stock,int64,Numeric measure,Max stock,180,0,148,340
+inventory_master,current_stock,int64,Numeric measure,Current stock,180,0,180,115928
+inventory_master,warehouse_bin,str,Category / text,Warehouse bin,180,0,95,C15
+invoices,invoice_id,str,Identifier / join key,Invoice id,18033,0,17836,INV-325361
+invoices,so_id,str,Identifier / join key,So id,18033,0,18033,SO-990591
+invoices,customer_id,str,Identifier / join key,Customer id,18033,0,500,C0070
+invoices,branch_id,str,Identifier / join key,Branch id,18033,0,6,AHM001
+invoices,invoice_date,datetime64[us],Date,Invoice date,18033,0,2203,2022-05-28 00:00:00
+invoices,due_date,datetime64[us],Date,Due date,18033,0,2235,2022-06-27 00:00:00
+invoices,total_order_value,int64,Numeric measure,Total order value,18033,0,16248,1345720
+invoices,total_gst_amount,float64,Numeric measure,Total gst amount,18033,0,16951,374439.6
+invoices,grand_total,float64,Numeric measure,Grand total,18033,0,16938,1720159.6
+invoices,payment_status,str,Category / text,Payment status,18033,0,3,Unpaid
+payments,payment_id,str,Identifier / join key,Payment id,19257,0,19055,PAY-207775
+payments,invoice_id,str,Identifier / join key,Invoice id,19257,0,16036,INV-786913
+payments,payment_date,datetime64[us],Date,Payment date,19257,0,2243,2023-10-07 00:00:00
+payments,payment_amount,float64,Numeric measure,Payment amount,19257,0,18778,3354624.0
+payments,payment_method,str,Category / text,Payment method,19257,0,5,Cheque
+products,product_id,str,Identifier / join key,Product id,30,0,30,P001
+products,product_name,str,Category / text,Product name,30,0,30,Hydraulic Pump HP-300
+products,category,str,Category / text,Category,30,0,15,Hydraulic
+products,machine_type,str,Category / text,Machine type,30,0,6,Excavator
+products,brand,str,Category / text,Brand,30,0,6,CAT
+products,model_compatibility,str,Category / text,Model compatibility,30,0,18,CAT 320D
+products,unit_cost,int64,Numeric measure,Unit cost,30,0,30,18950
+products,unit_price,int64,Numeric measure,Unit price,30,0,28,24500
+products,margin_percentage,float64,Numeric measure,Margin percentage,30,0,30,29.2
+products,gst_rate,int64,Numeric measure,Gst rate,30,0,2,28
+products,weight_kg,float64,Numeric measure,Weight kg,30,0,29,38.5
+products,dimensions_cm,str,Category / text,Dimensions cm,30,0,29,40x25x25
+products,material_type,str,Category / text,Material type,30,0,10,steel
+products,warranty_months,int64,Numeric measure,Warranty months,30,0,5,12
+products,reorder_level,int64,Numeric measure,Reorder level,30,0,20,15
+products,safety_stock,int64,Numeric measure,Safety stock,30,0,17,10
+products,max_stock_level,int64,Numeric measure,Max stock level,30,0,19,40
+products,lead_time_days,int64,Numeric measure,Lead time days,30,0,19,21
+products,criticality_level,str,Category / text,Criticality level,30,0,3,High
+products,usage_frequency,str,Category / text,Usage frequency,30,0,3,Medium
+products,uom,str,Category / text,Uom,30,0,3,piece
+products,last_purchase_price,int64,Numeric measure,Last purchase price,30,0,30,18500
+products,last_purchase_date,datetime64[us],Date,Last purchase date,30,0,30,2019-03-15 00:00:00
+purchase_orders_header,po_id,str,Identifier / join key,Po id,24000,0,24000,PO-141186
+purchase_orders_header,supplier_id,str,Identifier / join key,Supplier id,24000,0,8,SUP0001
+purchase_orders_header,branch_id,str,Identifier / join key,Branch id,24000,0,6,PUN001
+purchase_orders_header,order_date,datetime64[us],Date,Order date,24000,0,2192,2019-04-10 00:00:00
+purchase_orders_header,expected_delivery_date,datetime64[us],Date,Expected delivery date,24000,0,2207,2019-04-29 00:00:00
+purchase_orders_header,received_date,datetime64[us],Date,Received date,24000,2370,2207,2019-04-29 00:00:00
+purchase_orders_header,po_status,str,Category / text,Po status,24000,0,2,Received
+purchase_orders_header,total_cost,float64,Numeric measure,Total cost,24000,0,24000,22955232.11
+purchase_orders_header,total_gst_amount,float64,Numeric measure,Total gst amount,24000,0,24000,6427464.990800001
+purchase_orders_header,grand_total,float64,Numeric measure,Grand total,24000,0,24000,29382697.1008
+purchase_orders_lines,po_id,str,Identifier / join key,Po id,155495,0,24000,PO-141186
+purchase_orders_lines,line_number,int64,Numeric measure,Line number,155495,0,12,1
+purchase_orders_lines,product_id,str,Identifier / join key,Product id,155495,0,30,P004
+purchase_orders_lines,quantity,int64,Numeric measure,Quantity,155495,0,281,234
+purchase_orders_lines,unit_cost,float64,Numeric measure,Unit cost,155495,0,142292,34709.54
+purchase_orders_lines,gst_rate,int64,Numeric measure,Gst rate,155495,0,2,28
+purchase_orders_lines,line_total,float64,Numeric measure,Line total,155495,0,155224,8122032.36
+purchase_orders_lines,gst_amount,float64,Numeric measure,Gst amount,155495,0,155254,2274169.0608
+purchase_orders_lines,line_grand_total,float64,Numeric measure,Line grand total,155495,0,155269,10396201.4208
+sales_orders_header,so_id,str,Identifier / join key,So id,20000,0,20000,SO-990591
+sales_orders_header,customer_id,str,Identifier / join key,Customer id,20000,0,500,C0070
+sales_orders_header,branch_id,str,Identifier / join key,Branch id,20000,0,6,AHM001
+sales_orders_header,order_date,datetime64[us],Date,Order date,20000,0,2192,2022-05-24 00:00:00
+sales_orders_header,delivery_date,datetime64[us],Date,Delivery date,20000,0,2204,2022-05-28 00:00:00
+sales_orders_header,order_status,str,Category / text,Order status,20000,0,2,Delivered
+sales_orders_header,payment_terms,str,Category / text,Payment terms,20000,0,5,Net 30
+sales_orders_header,total_order_value,int64,Numeric measure,Total order value,20000,0,17905,1345720
+sales_orders_header,total_gst_amount,float64,Numeric measure,Total gst amount,20000,0,18749,374439.6
+sales_orders_header,grand_total,float64,Numeric measure,Grand total,20000,0,18735,1720159.6
+sales_orders_header,sales_channel,str,Category / text,Sales channel,20000,0,4,Counter Sale
+sales_orders_lines,so_id,str,Identifier / join key,So id,130402,0,20000,SO-990591
+sales_orders_lines,line_number,int64,Numeric measure,Line number,130402,0,12,1
+sales_orders_lines,product_id,str,Identifier / join key,Product id,130402,0,30,P018
+sales_orders_lines,quantity,int64,Numeric measure,Quantity,130402,0,20,19
+sales_orders_lines,unit_price,int64,Numeric measure,Unit price,130402,0,28,11300
+sales_orders_lines,gst_rate,int64,Numeric measure,Gst rate,130402,0,2,28
+sales_orders_lines,line_total,int64,Numeric measure,Line total,130402,0,534,214700
+sales_orders_lines,gst_amount,float64,Numeric measure,Gst amount,130402,0,534,60116.00000000001
+sales_orders_lines,line_grand_total,float64,Numeric measure,Line grand total,130402,0,534,274816.0
+stock_ledger,movement_id,str,Identifier / join key,Movement id,237230,0,237230,MOV-OUT-184742
+stock_ledger,product_id,str,Identifier / join key,Product id,237230,0,30,P001
+stock_ledger,branch_id,str,Identifier / join key,Branch id,237230,0,6,AHM001
+stock_ledger,movement_type,str,Category / text,Movement type,237230,0,3,OUT
+stock_ledger,movement_date,datetime64[us],Date,Movement date,237230,0,2218,2019-01-03 00:00:00
+stock_ledger,quantity,int64,Numeric measure,Quantity,237230,0,300,8
+stock_ledger,reference_type,str,Category / text,Reference type,237230,0,3,SO
+stock_ledger,reference_id,str,Identifier / join key,Reference id,237230,0,43709,SO-157767
+stock_ledger,running_balance,int64,Numeric measure,Running balance,237230,0,98171,228
+suppliers,supplier_id,str,Identifier / join key,Supplier id,8,0,8,SUP0001
+suppliers,supplier_name,str,Category / text,Supplier name,8,0,8,Shenzhen OEM Supplies
+suppliers,supplier_type,str,Category / text,Supplier type,8,0,3,OEM
+suppliers,product_category,str,Category / text,Product category,8,0,3,Medium Parts
+suppliers,city,str,Category / text,City,8,0,8,Shenzhen
+suppliers,province,str,Category / text,Province,8,0,6,Guangdong
+suppliers,region,str,Category / text,Region,8,0,3,South China
+suppliers,pincode,int64,Numeric measure,Pincode,8,0,8,586808
+suppliers,lead_time_days,int64,Numeric measure,Lead time days,8,0,7,19
+suppliers,reliability_score,int64,Numeric measure,Reliability score,8,0,3,5
+suppliers,import_duty_rate,int64,Numeric measure,Import duty rate,8,0,4,8
+suppliers,china_tax_id,str,Identifier / join key,China tax id,8,0,8,90SUZHOU398241
