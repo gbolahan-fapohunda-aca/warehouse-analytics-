@@ -1,0 +1,6 @@
+KPI,Owner,Frequency,Current,Proposed target
+Supplier on-time %,Procurement,Monthly,84.9,92
+Collection rate %,Finance,Monthly,79.9,90
+Sales cancellation %,Sales,Monthly,9.8,5
+Units received / issued,Inventory,Monthly,18.1,1.0 until excess clears
+Forecast WAPE %,Analytics,Monthly,32.4,28
